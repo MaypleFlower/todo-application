@@ -47,3 +47,10 @@ signedOut.guidance = We did not save your answers.
 
 unauthorised.title = You can’t access this service with this account
 unauthorised.heading = You can’t access this service with this account
+
+taskInput.title = taskInput
+taskInput.heading = taskInput
+taskInput.checkYourAnswersLabel = taskInput
+taskInput.error.required = Enter taskInput
+taskInput.error.length = TaskInput must be 100 characters or less
+taskInput.change.hidden = TaskInput

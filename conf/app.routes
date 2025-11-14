@@ -31,3 +31,8 @@ POST    /update/:id           controllers.TodoListController.updateItem(id: java
 DELETE  /deleteAll            controllers.TodoListController.deleteAll()
 
 DELETE  /delete/:id          controllers.TodoListController.deleteItem(id: java.util.UUID)
+
+GET        /taskInput                        controllers.TaskInputController.onPageLoad(mode: Mode = NormalMode)
+POST       /taskInput                        controllers.TaskInputController.onSubmit(mode: Mode = NormalMode)
+GET        /changeTaskInput                  controllers.TaskInputController.onPageLoad(mode: Mode = CheckMode)
+POST       /changeTaskInput                  controllers.TaskInputController.onSubmit(mode: Mode = CheckMode)
